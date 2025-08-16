@@ -1,0 +1,42 @@
+.payment .payment-content form {
+  border: 2px solid #eee;
+  padding: 15px 25px !important;
+  border-radius: 8px;
+  box-shadow: 2px 2px 3px #eee, -2px -2px 3px #eee;
+}
+
+.payment .payment-content {
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 30px;
+}
+
+.payment .payment-content .tablePayment {
+  height: fit-content !important;
+}
+
+
+.payment form label {
+  margin-bottom: 3px;
+}
+
+.payment form label,
+input {
+  font-size: 18px !important;
+}
+
+.payment form input {
+  border-color: #777 !important;
+  margin-bottom: 15px;
+}
+
+.payment form button {
+  margin-top: 5px;
+  font-size: 18px !important;
+}
+
+@media(max-width: 767px){
+  .payment .payment-content {
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 0px;
+  }
+}

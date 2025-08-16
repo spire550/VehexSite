@@ -1,0 +1,31 @@
+.contact .contactBox,
+.contactForm form{
+  border: 2px solid var(--main-color) !important;
+}
+.contact .container{
+  top: -150px;
+  left: 0;
+  border-radius: 30px;
+}
+
+.contactForm form input,
+.contactForm form textarea{
+  border-color: rgb(169, 169, 169);
+}
+.contactForm form textarea{
+  resize: none;
+}
+.contactForm form button:hover{
+  transform: scale(1.03);
+}
+
+@media(max-width: 767px){
+  .contact .contactForm form{
+    flex-direction: column !important;
+    gap: 0 !important;
+  }
+  .contact .contactForm form .right,
+  .contact .contactForm form .left{
+    width: 100% !important;
+  }
+}

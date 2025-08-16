@@ -1,0 +1,34 @@
+.slider-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .slick-slider {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+  }
+  
+  .slick-list {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .slick-track {
+    display: flex;
+    align-items: center;
+  }
+  
+  .slick-slide {
+    display: inline-block;
+    outline: none;
+  }
+  
+
+@media(max-width: 767px){
+  .container .productDetail.row{
+    width: 100% !important;
+  }
+}

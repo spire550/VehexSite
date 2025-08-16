@@ -1,0 +1,7 @@
+
+@media(max-width: 500px){
+  .row .col-md-10 .CartDetails{
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+}

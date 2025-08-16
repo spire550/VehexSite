@@ -1,0 +1,52 @@
+.quality{
+  padding: 80px 0 130px;
+  position: relative;
+  background-color: #D10012 !important;
+}
+.quality .line{
+  bottom: 10% !important;
+  right: 0 !important;
+  width: 80%;
+}
+.warrantyElements{
+  width: 50% !important;
+}
+.warrantyElements .element{
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: var(--main-color);
+  font-weight: 700;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.warrantyElements .element i{
+  left: -12px;
+  top: -7px;
+}
+@media(max-width: 992px){
+  .warrantyElements{
+    width: 75% !important;
+  }
+}
+@media(max-width: 767px){
+  .quality span{
+    font-size: 22px !important;
+  }
+  .warrantyElements{
+    width: 90% !important;
+  }
+  .warrantyElements .element{
+    width: 100px !important;
+    height: 100px !important;
+    font-size: 16px !important;
+  }
+  .warrantyElements .element i{
+    font-size: 25px !important;
+    left: -2px !important;
+    top: 0px !important;
+  }
+}

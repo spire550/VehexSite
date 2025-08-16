@@ -1,0 +1,11 @@
+.dashboard{
+  margin-top: 50px !important;
+}
+.dashboard p{
+  font-size: 50px;
+}
+.dashboard p span{
+  margin-top: -20px;
+  font-weight: 400;
+  font-size: 20px;
+}

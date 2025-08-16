@@ -1,0 +1,81 @@
+.maintenance h2 {
+  font-size: 40px !important;
+}
+.maintenance label{
+  padding: 0;
+}
+.maintenance input{
+  border: 2px solid #aaa;
+}
+.maintenance button {
+  background-color: #c2272d !important;
+}
+.maintenance form .big{
+  display: none !important;
+}
+.maintenance form .big.content-active{
+  display: block !important;
+}
+.maintenance .headd i {
+  left: 140px !important;
+  top: 4px !important;
+  font-size: 20px !important;
+}
+h1.heading-active{ 
+  width: 100% !important;
+  background-color: var(--main-color) !important;
+}
+.headd h1{
+  cursor: pointer;
+}
+.headd h1+i{
+  color: black;
+}
+h1.heading-active {
+  color: white !important;
+}
+.maintenance .dataForm .content-active {
+  display: block !important;
+}
+.maintenance input[type="radio"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border: 2px solid var(--main-color) !important;
+  border-radius: 50% !important;
+  width: 15px !important;
+  height: 15px !important;
+}
+.maintenance input[type="radio"]:checked {
+  -webkit-appearance: radio;
+  -moz-appearance: radio;
+  appearance: radio;
+}
+@media(max-width:992px){
+  .maintenance .data .box .imageCover{
+    width: 100% !important;
+  }
+  .maintenance .box{
+    flex-direction: column-reverse !important;
+    align-items: flex-start !important;
+  }
+  .maintenance .data{
+    flex-direction: column !important;
+  }
+  .maintenance .dataa{
+    flex-direction: row !important;
+  }
+  .maintenance .dataa div label{
+    font-size: 16px !important;
+  }
+}
+
+@media(max-width:767px){
+    .maintenance .data .box .text h1{
+      font-size: 30px !important;
+    }
+    .maintenance .data .box .text h2{
+      font-weight: 700 !important;
+      font-size: 35px !important;
+    }
+}

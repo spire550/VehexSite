@@ -1,0 +1,5 @@
+@media(max-width: 767px){
+  .howtoorder .list-details{
+    flex-direction: column !important;
+  }
+}

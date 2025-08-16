@@ -1,0 +1,23 @@
+/* Start Up BTN */
+#backToTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 60px;
+  right: 20px;
+  z-index: 99;
+  font-size: 20px;
+  border: none;
+  outline: none;
+  background-color: #1300006c;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 4px;
+  transition: 0.7s;
+  border: 3px solid white;
+}
+#backToTopBtn:hover{
+  color: var(--main-color);
+  border: 3px solid var(--main-color);
+}
+/* Start Up BTN */

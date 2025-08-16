@@ -1,0 +1,101 @@
+.caruser{
+  background-color: #000000 !important;
+}
+.caruser .userCarData .container{
+  background-color: #000000 !important;
+
+}
+
+.activeToggleCar{
+  background-color: var(--main-color) !important;
+  color: white !important;
+}
+.activationContent{
+  display: block !important;
+}
+.addvehicle{
+  border-top: none;
+  border-bottom: 1px solid #eee !important;
+  border-left: 1px solid #eee !important;
+  border-right: 1px solid #eee !important;
+  border-radius: 0 0 10px 10px !important;
+
+}
+
+
+.caruser .dataForm form input{
+  border-color: rgb(135, 135, 135) !important;
+}
+ .userCarData .cardd .box:not(:last-child){
+  border-bottom: 2px solid var(--main-color) !important;
+}
+
+@media(max-width: 767px){
+  .choiceMethod{
+    flex-direction: column !important;
+  }
+  .choiceMethod >div{
+    width: 100% !important;
+  }
+  .caruser .container{
+    width: 100% !important;
+  }
+  .caruser .dataForm{
+    padding: 20px !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .caruser .dataForm .choiceMethod{
+    flex-direction: column !important;
+    gap: 5px !important;
+    align-items: start !important;
+  }
+  .caruser .userCarData .container{
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+
+  }
+  .userCarData .cardd .box{
+    flex-direction: column !important;
+
+  }
+}
+
+@media(max-width: 600px){
+
+
+  .userCarData .imgCar img{
+    width: 100% !important;
+  }
+  .userCarData .cardd .box .dataControl{
+    flex-direction: column !important;
+    gap: 20px !important;
+    width: 100% !important;
+
+  }
+
+}
+
+@media(max-width: 500px){
+  .caruser .userCarData .cardd .box .dataControl{
+    width: 100% !important;
+  }
+  .caruser .userCarData .cardd .box {
+    flex-direction: column !important;
+  }
+  .caruser .userCarData .cardd .box .imgCar{
+    width: 100% !important;
+    display: flex !important;
+    justify-content: start !important;
+    align-items: start !important;
+  }
+  .caruser .userCarData .cardd .box{
+    width: 100% !important;
+    display: flex !important;
+    justify-content: start !important;
+    align-items: start !important;
+  }
+
+}

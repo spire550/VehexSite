@@ -1,0 +1,16 @@
+.ProductForm{
+  box-shadow: -1px -1px 10px 2px #c1c1c1 , 1px 1px 10px 2px #c1c1c1;
+  padding: 30px 10px;
+  border-radius: 10px;
+}
+.ProductForm .d-grid{
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px !important;
+}
+
+@media(max-width:767px){
+  .ProductForm .d-grid{
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 0px !important;
+  }
+}

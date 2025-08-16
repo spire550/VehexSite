@@ -1,0 +1,11 @@
+table {
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+  border: 1px solid #aaa !important;
+}
+
+table thead tr th{
+  color: var(--main-color) !important;
+  font-size: 20px;
+}

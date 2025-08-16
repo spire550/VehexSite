@@ -1,0 +1,5 @@
+@media(max-width:470px){
+  .flex-question{
+    flex-direction: column !important;
+  }
+}

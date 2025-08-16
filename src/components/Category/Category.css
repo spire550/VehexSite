@@ -1,0 +1,52 @@
+.categories{
+  width: 250px;
+  height: 100vh;
+
+}
+
+.categories .settings-box .item ul li{
+  transition: var(--transition);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+.categories .settings-box .item ul li:hover,
+.categories .settings-box .item ul li.active {
+  color: white !important;
+  background-color: var(--main-color);
+}
+
+
+
+
+/* Start Settings Box */
+.settings-box {
+  transition: var(--transition);
+  position: fixed;
+  left: -200px;
+  width: 200px;
+  z-index: 50;
+  min-height: 100vh;
+  transition: .3s;
+  border-top: 1px solid white;
+  background-color: black;
+}
+.settings-box.open {
+  left: 0;
+}
+.settings-box .toggle-settings {
+  position: absolute;
+  right: -35px;
+  top: 5px;
+  background-color: #FFF;
+  text-align: center;
+  cursor: pointer;
+  width: 30px;
+}
+.settings-box .item ul{
+  max-height: 470px !important;
+  overflow-y: auto;
+  position: relative;
+  scrollbar-color: var(--second-color) black;
+}

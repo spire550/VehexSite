@@ -1,0 +1,38 @@
+.image{
+  background-image: url('../../Assets/Post3.65b1272ac4b291.79834324.png');
+  background-size: cover;
+  background-position: top center;
+  width: 100% !important;
+  height: 100vh !important;
+}
+.image .overlay .submitContent{
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+@media(max-width: 992px){
+  .image .overlay .submitContent{
+    width: 75% !important;
+  }
+  .image .overlay form label,
+  .image .overlay form input,
+  .image .overlay form button{
+    font-size: 18px !important;
+  }
+}
+@media(max-width: 560px){
+  .image .overlay .submitContent{
+    width: 100% !important;
+  }
+  .image .overlay form label,
+  .image .overlay form input,
+  .image .overlay form button{
+    font-size: 18px !important;
+  }
+}
+@media(max-width: 410px){
+  .image .overlay form .question,
+  .image .overlay form .question a{
+    font-size: 13px !important;
+  }
+}

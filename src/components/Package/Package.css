@@ -1,0 +1,92 @@
+.right-section .allPackages {
+  grid-template-columns: repeat(5, 1fr);
+  column-gap: 20px;
+}
+
+.right-section .allPackages .box {
+  border: 1px solid var(--main-color) !important;
+  margin-bottom: 20px;
+  transition: 0.4s !important;
+  height: auto !important;
+}
+
+.right-section .allPackages .box:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.right-section .allPackages .box .productInfo {
+  padding: 7px 10px;
+}
+
+.right-section .allPackages .box .productInfo p {
+  line-height: 1.7;
+  width: 100% !important;
+  overflow-y: auto !important;
+}
+
+.right-section .allPackages .box  p.productTitle{
+  font-size: 15px !important;
+}
+.right-section .allPackages .box  p.description{
+  font-size: 12px !important;
+}
+.right-section .allPackages .box  p.price{
+  font-size: 13px !important;
+}
+.right-section .allPackages .box  p.price span{
+  font-weight: 400;
+}
+.right-section .allPackages .box button{
+  font-size: 15px !important;
+}
+
+
+@media(max-width: 1200px){
+  .right-section .allPackages{
+    grid-template-columns: repeat(4 ,1fr);
+  }
+}
+
+@media(max-width: 992px){
+  .right-section .allPackages{
+    grid-template-columns: repeat(3 ,1fr);
+  }
+}
+
+@media(max-width: 767px){
+  .right-section .allPackages{
+    grid-template-columns: repeat(2 ,1fr);
+  }
+}
+
+@media(max-width: 470px){
+  .right-section .allPackages{
+    grid-template-columns: repeat(1 ,1fr);
+  }
+  .right-section .allPackages .packageImg img{
+    height: 220px !important;
+  }
+  .right-section .allPackages .box  p.productTitle{
+    font-size: 22px !important;
+  }
+  .right-section .allPackages .box  p.description{
+    font-size: 18px !important;
+  }
+  .right-section .allPackages .box  p.price{
+    font-size: 18px !important;
+  }
+  .right-section .allPackages .box  p.price span{
+    font-weight: 400;
+  }
+  .right-section .allPackages .box button{
+    font-size: 18px !important;
+  }
+}
+
+
+@media(max-width: 767px){
+  .container .packageDetail.row{
+    width: 100% !important;
+  }
+  }
